@@ -1,0 +1,42 @@
+{
+  "environment": {
+    "python": "3.14.2 (main, Sep 14 2026, 03:03:51) [Clang 23.0.0git (https:/github.com/llvm/llvm-project e5927fecf8a6ce89e1a4eac5b8",
+    "platform": "emscripten"
+  },
+  "discovered": 364,
+  "sync_run": 348,
+  "sync_passed": 346,
+  "async_passed": 16,
+  "passed": 362,
+  "failures": 0,
+  "errors": 0,
+  "skipped": [
+    {
+      "test": "tests.test_cli.ProcessCliTests.test_fresh_process_async_trajectory",
+      "reason": "sandbox cannot spawn OS processes"
+    },
+    {
+      "test": "tests.test_cli.ProcessCliTests.test_fresh_process_record_and_replay",
+      "reason": "sandbox cannot spawn OS processes"
+    }
+  ],
+  "async_method": "Exact IsolatedAsyncioTestCase methods awaited in the existing browser loop with setup, teardown, cleanup",
+  "native_installation_verified": false,
+  "native_subprocess_tests_verified": false,
+  "compiled_python_files": 34,
+  "final_entrypoint_smoke_statuses": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "source_lines": 7944,
+  "line_categories": {
+    "src/": 1168,
+    "tests/": 6267,
+    "examples/": 98,
+    "tools/": 26,
+    "docs/config": 385
+  }
+}
