@@ -6,12 +6,12 @@ import time
 import weakref
 from pathlib import Path
 
-from .artifacts import FORMAT, read_artifact, trajectory_tree, write_artifact
-from .context import ACTIVE, PARENT, SUPPRESS
-from .errors import CaptureError, ConfigurationError, PyrecError, ReplayError, ValidationError
-from .normalization import ParameterRules
-from .ownership import Project
-from .values import canonical, capture_exception, decode, encode, result_outcome, restore_outcome
+from pyrec.models.artifacts import FORMAT, read_artifact, trajectory_tree, write_artifact
+from pyrec.models.context import ACTIVE, PARENT, SUPPRESS
+from pyrec.models.errors import CaptureError, ConfigurationError, PyrecError, ReplayError, ValidationError
+from pyrec.core.normalization import ParameterRules
+from pyrec.core.ownership import Project
+from pyrec.models.values import canonical, capture_exception, decode, encode, result_outcome, restore_outcome
 
 
 class Span:

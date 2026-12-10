@@ -1,2 +1,2 @@
-from .cli import main
+from pyrec.cli import main
 raise SystemExit(main())

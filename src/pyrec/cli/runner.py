@@ -2,10 +2,10 @@
 import runpy
 import sys
 from pathlib import Path
-from .artifacts import read_artifact
-from .errors import ConfigurationError
-from .files import open_file
-from .session import Session
+from pyrec.models.artifacts import read_artifact
+from pyrec.models.errors import ConfigurationError
+from pyrec.instrumentation.files import open_file
+from pyrec.core.session import Session
 
 
 def run_script(script, arguments=(), *, mode="record", output=None,

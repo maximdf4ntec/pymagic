@@ -3,8 +3,8 @@ from contextlib import contextmanager
 import functools
 import inspect
 import types
-from .context import ACTIVE
-from .errors import ConfigurationError, OwnershipError
+from pyrec.models.context import ACTIVE
+from pyrec.models.errors import ConfigurationError, OwnershipError
 
 
 @contextmanager

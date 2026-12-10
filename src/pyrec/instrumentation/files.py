@@ -1,10 +1,10 @@
 """Opt-in project-local open wrapper. builtins.open is never modified."""
 import builtins
 import os
-from .context import ACTIVE, SUPPRESS
-from .errors import ConfigurationError, ProtocolError
-from .resources import acquire
-from .values import digest, encode
+from pyrec.models.context import ACTIVE, SUPPRESS
+from pyrec.models.errors import ConfigurationError, ProtocolError
+from pyrec.instrumentation.resources import acquire
+from pyrec.models.values import digest, encode
 
 FILE_METHODS = ("read", "readline", "readlines", "write", "writelines", "seek",
                 "tell", "flush", "truncate", "close", "__enter__", "__next__")

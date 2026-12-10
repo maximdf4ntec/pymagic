@@ -1,8 +1,8 @@
 """Attribute-based node marking and explicit project boundary decorators."""
 import functools
 import inspect
-from .context import ACTIVE
-from .errors import ConfigurationError
+from pyrec.models.context import ACTIVE
+from pyrec.models.errors import ConfigurationError
 
 
 def _decorate(function, operation, external, metadata):

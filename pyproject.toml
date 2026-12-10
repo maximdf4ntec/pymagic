@@ -12,7 +12,7 @@ dependencies = []
 
 [project.scripts]
 pyrec = "pyrec.cli:main"
-pyrec-trace = "pyrec.trace_cli:main"
+pyrec-trace = "pyrec.cli.trace:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

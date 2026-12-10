@@ -1,8 +1,8 @@
 """First console entry: pyrec record / pyrec replay."""
 import argparse
 import sys
-from .errors import PyrecError
-from .runner import run_script, replay_script
+from pyrec.models.errors import PyrecError
+from pyrec.cli.runner import run_script, replay_script
 
 
 def parser():
